@@ -1,4 +1,4 @@
-# Security tooling config. Changes need approval from @kstl-scratch/security-reviewers (see .github/CODEOWNERS).
+# Security tooling config. Changes need approval from @SecurixGrid/security-reviewers (see .github/CODEOWNERS).
 # Hook revisions are pinned to full commit hashes. Update with: pre-commit autoupdate --freeze
 
 repos:
