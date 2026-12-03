@@ -72,8 +72,8 @@ jobs:
 
       - name: Install Terraform and TFLint (pinned, checksum-verified)
         env:
-          TERRAFORM_VERSION: 1.16.6
-          TERRAFORM_SHA256: 38034b38d03096399a7a1264a14561a8029b2b496fd1f169452656e53968f1b7
+          TERRAFORM_VERSION: 1.17.2
+          TERRAFORM_SHA256: e6f16b2f0b137ee5729caa8c4e79a3bae4ee261acd198a1fcfa8584a6296605b
           TFLINT_VERSION: 0.64.0
           TFLINT_SHA256: cca9d13e2e1d7a2c627af60ff899a3c9b74212899416aeb96ec764d2ef954537
         run: |
